@@ -1,0 +1,56 @@
+ATG CHATBOT - INSTALLATION GUIDE
+================================
+
+QUICK START:
+-----------
+1. Extract the ZIP file to a folder
+2. Open terminal/command prompt in that folder
+3. Run: pip install -r requirements.txt
+4. Run: python interface.py
+
+SYSTEM REQUIREMENTS:
+------------------
+- Python 3.8 or higher
+- 2GB free RAM (minimum)
+- 1GB free disk space
+- Internet connection (for first run)
+
+INSTALLATION STEPS:
+------------------
+
+Step 1: Install Python Dependencies
+   pip install -r requirements.txt
+
+Step 2: Run the Chatbot
+   python3 interface.py
+
+Step 3: Optional - Test the System
+   python3 demo_examples.py demo
+   python3 demo_examples.py test
+   python3 demo_examples.py benchmark
+
+USAGE OPTIONS:
+-------------
+- Basic: python3 interface.py
+- CPU only: python3 interface.py --model cpu
+- Small memory: python3 interface.py --window-size 3
+- Creative mode: python3 interface.py --temperature 0.9
+
+TROUBLESHOOTING:
+---------------
+- If model download fails: Check internet connection
+- If out of memory: Use --model cpu --window-size 2
+- If import errors: Run pip install -r requirements.txt --upgrade
+
+FIRST CONVERSATION EXAMPLE:
+--------------------------
+User: What is the capital of France?
+Bot: The capital of France is Paris.
+
+User: And what about Italy?
+Bot: The capital of Italy is Rome.
+
+User: /exit
+Exiting chatbot. Goodbye!
+
+For more details, see README.md
